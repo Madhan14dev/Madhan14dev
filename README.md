@@ -1,52 +1,73 @@
-# Madhan J
+<h1 align="center">Madhan J</h1>
+<p align="center"><strong>AI Engineer · Agentic AI · RAG · LLM Evaluation</strong></p>
+<p align="center">
+  <a href="https://madhan14dev.github.io/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/madhan-j-ai-dev/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:madhanjdeveloper@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/Madhanj1422/Stanza_POS_Finetuned">Hugging Face</a>
+</p>
 
-**AI Engineer | Agentic AI · Retrieval-Augmented Generation · LLM Evaluation**
+I build AI systems for complex information and decision workflows, with an emphasis on retrieval quality, evidence-grounded generation, secure agent execution and evaluation. I work across the LLM application stack, from document ingestion and vector search to backend APIs, orchestration and reliability testing.
 
-I build AI applications that connect language models, retrieval systems and backend services. My focus is on evidence-grounded responses, controlled agent execution and measurable reliability.
+## Selected engineering projects
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-24292f?style=flat-square&logo=github&logoColor=white)](https://madhan14dev.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/madhan-j-ai-dev/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:madhanjdeveloper@gmail.com)
+### [Warrant — Customer Support Agent](https://github.com/Madhan14dev/customer_support_agent)
 
-## Featured projects
+A policy-controlled agent for a simulated e-commerce environment, with human approval, durable workflow checkpoints, customer data isolation and idempotent actions.
 
-| Project | Engineering focus |
-| :--- | :--- |
-| [**Warrant — Customer Support Agent**](https://github.com/Madhan14dev/customer_support_agent) | LangGraph workflows, policy-controlled tool calling, human approval, persistent checkpoints, PostgreSQL row-level security and idempotent execution. |
-| [**LLM Evaluation Harness**](https://github.com/Madhan14dev/LLM_evaluation_harness) | Reusable evaluation contracts, retrieval and citation checks, fault injection and regression gates in CI. Work in progress. |
-| [**ML Validation vs. Future Data**](https://github.com/Madhan14dev/ml-validation-vs-future) | Reproducible tabular ML experiments comparing random and temporal splits, leakage prevention, model evaluation and distribution shift. |
-| [**Low-Resource Language NLP**](https://huggingface.co/Madhanj1422/Stanza_POS_Finetuned) | POS tagging and NLP research using transformer models and Hugging Face. |
-| [**Stock Alert Automation**](https://github.com/Madhan14dev/Stock-Alert-Automation-UiPath) | UiPath workflow for stock-price monitoring and threshold-based email alerts. |
+**Evaluation:** 0 cross-customer data leaks and 0 policy violations across 1,916 hostile tool calls in the documented offline safety test. Live-model evaluation is pending.
 
-## Applied AI experience
+`LangGraph` · `FastAPI` · `PostgreSQL` · `Docker` · [Evaluation report](https://github.com/Madhan14dev/customer_support_agent/blob/main/docs/evaluation.md)
+
+### [LLM Evaluation Harness](https://github.com/Madhan14dev/LLM_evaluation_harness)
+
+A reusable framework for testing RAG applications, checking retrieval, refusals and citation accuracy, and blocking regressions through CI gates. Includes a deterministic runner and seeded faults; evaluation results are not yet published.
+
+`Python` · `RAG Evaluation` · `GitHub Actions` · `Fault Injection`
+
+### [ML Validation vs. Future Data](https://github.com/Madhan14dev/ml-validation-vs-future)
+
+Reproducible experiments on 41,188 records from the UCI Bank Marketing dataset, comparing random, temporal and rolling splits while controlling data leakage and distribution shift.
+
+`Python` · `scikit-learn` · `NumPy` · `ML Evaluation`
+
+### [Expense API](https://github.com/Madhan14dev/expense-api)
+
+An authenticated REST API with async database access, migrations, API tests and containerized PostgreSQL deployment.
+
+`FastAPI` · `SQLAlchemy` · `PostgreSQL` · `Pytest` · `Docker`
+
+Additional work: [Low-resource language NLP](https://huggingface.co/Madhanj1422/Stanza_POS_Finetuned) · [Stock alert automation](https://github.com/Madhan14dev/Stock-Alert-Automation-UiPath)
+
+## Professional experience
 
 **Associate Engineer — IITM Pravartak Technologies Foundation**
 
-- Worked on agentic RAG workflows for financial document analysis, including PDF and spreadsheet ingestion, evidence retrieval and structured outputs.
-- Designed hybrid retrieval with PostgreSQL/pgvector, semantic and keyword search, reciprocal rank fusion (RRF), metadata filtering and reranking.
-- Worked with multi-agent orchestration, validated tool calls, human-in-the-loop workflows, retries and fallback mechanisms.
-- Focused on retrieval quality, grounding, evaluation and observability with RAGAS, DeepEval, Phoenix and Pytest.
+- Contributed to agentic RAG pipelines for financial document analysis, with PDF and spreadsheet ingestion, evidence retrieval and structured outputs.
+- Worked on hybrid retrieval using PostgreSQL/pgvector, semantic and keyword search, RRF, metadata filtering and reranking.
+- Implemented and evaluated AI workflows involving multi-agent orchestration, validated tool calls, human review, retries and fallbacks.
 
-**Earlier experience:** Data Analyst Intern at Learn Basics — PostgreSQL, SQL reporting, Metabase dashboards and LaTeX-based reporting workflows.
+**Data Analyst Intern — Learn Basics**
 
-## Technical stack
+Developed PostgreSQL-backed reporting workflows, Metabase dashboards, SQL views and LaTeX reports.
 
-| Area | Tools & techniques |
+## Technical expertise
+
+| Area | Technologies |
 | :--- | :--- |
-| AI & orchestration | LangChain, LangGraph, LLMs, agentic workflows, tool calling, structured outputs |
-| Retrieval | PostgreSQL, pgvector, FAISS, hybrid search, RRF, query expansion, BGE reranking |
-| Backend & data | Python, FastAPI, Pydantic, SQL, Polars, DuckDB, Valkey |
+| LLM applications | LangChain, LangGraph, agentic workflows, structured outputs, tool calling |
+| Retrieval & document intelligence | RAG, pgvector, FAISS, hybrid search, RRF, query expansion, BGE reranking |
+| Python & backend | Python, FastAPI, Pydantic, SQL, Polars, DuckDB, Valkey |
 | Models & inference | vLLM, Hugging Face Transformers, PyTorch |
-| Evaluation & reliability | RAGAS, DeepEval, Phoenix, Pytest, guardrails, CI regression checks |
-| Engineering | Git, GitHub Actions, Docker, REST APIs |
+| Evaluation & reliability | RAGAS, DeepEval, Arize Phoenix, Pytest, guardrails, CI regression testing |
+| Engineering | PostgreSQL, Git, GitHub Actions, Docker, REST APIs |
 
-## Education & certifications
+## Education
 
-- Bachelor's degree in Artificial Intelligence & Data Science — K.S.Rangasamy College of Technology
-- [HackerRank Python](https://www.hackerrank.com/certificates/1fdb0c82789c) · [HackerRank SQL Intermediate](https://www.hackerrank.com/certificates/5d6ba6437a53) · [LeetCode](https://leetcode.com/u/madhan_dev14/)
+Bachelor's degree in Artificial Intelligence & Data Science — K.S.Rangasamy College of Technology
 
-## Open to opportunities
+[Python certification](https://www.hackerrank.com/certificates/1fdb0c82789c) · [SQL certification](https://www.hackerrank.com/certificates/5d6ba6437a53) · [LeetCode](https://leetcode.com/u/madhan_dev14/)
 
-AI Engineer, Generative AI Engineer, Applied AI Engineer and LLM application engineering roles.
+---
 
-Based in Chennai, India · Open to Chennai, Bengaluru and remote opportunities.
+**Open to AI Engineering, Applied AI and Generative AI opportunities** · Chennai, Bengaluru or remote.
