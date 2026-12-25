@@ -1,10 +1,18 @@
 <h1 align="center">Madhan J</h1>
 <p align="center"><strong>AI Engineer · Agentic AI · RAG · LLM Evaluation</strong></p>
 <p align="center">
-  <a href="https://madhan14dev.github.io/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/madhan-j-ai-dev/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:madhanjdeveloper@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://huggingface.co/Madhanj1422/Stanza_POS_Finetuned">Hugging Face</a>
+  <a href="https://madhan14dev.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-24292f?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/madhan-j-ai-dev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:madhanjdeveloper@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://huggingface.co/Madhanj1422/Stanza_POS_Finetuned"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
+</p>
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
 </p>
 
 I build AI systems for complex information and decision workflows, with an emphasis on retrieval quality, evidence-grounded generation, secure agent execution and evaluation. I work across the LLM application stack, from document ingestion and vector search to backend APIs, orchestration and reliability testing.
@@ -18,6 +26,13 @@ A policy-controlled agent for a simulated e-commerce environment, with human app
 **Evaluation:** 0 cross-customer data leaks and 0 policy violations across 1,916 hostile tool calls in the documented offline safety test. Live-model evaluation is pending.
 
 `LangGraph` · `FastAPI` · `PostgreSQL` · `Docker` · [Evaluation report](https://github.com/Madhan14dev/customer_support_agent/blob/main/docs/evaluation.md)
+
+<p align="center">
+  <a href="https://github.com/Madhan14dev/customer_support_agent">
+    <img alt="Warrant demo console showing customer chat, workflow trace and staff approval" src="https://raw.githubusercontent.com/Madhan14dev/customer_support_agent/main/docs/console.png" width="740">
+  </a>
+</p>
+<p align="center"><sub>Warrant demo — customer chat, workflow trace, staff approval and audit log.</sub></p>
 
 ### [LLM Evaluation Harness](https://github.com/Madhan14dev/LLM_evaluation_harness)
 
