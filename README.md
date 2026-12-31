@@ -29,7 +29,7 @@ A policy-controlled agent for a simulated e-commerce environment, with human app
 
 <p align="center">
   <a href="https://github.com/Madhan14dev/customer_support_agent">
-    <img alt="Warrant demo console showing customer chat, workflow trace and staff approval" src="https://raw.githubusercontent.com/Madhan14dev/customer_support_agent/main/docs/console.png" width="740">
+    <!-- <img alt="Warrant demo console showing customer chat, workflow trace and staff approval" src="https://raw.githubusercontent.com/Madhan14dev/customer_support_agent/main/docs/console.png" width="740"> -->
   </a>
 </p>
 <p align="center"><sub>Warrant demo — customer chat, workflow trace, staff approval and audit log.</sub></p>
